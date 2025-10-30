@@ -1,3 +1,4 @@
+#these are the changes made by zainab umar in the docker file.
 # Step 1: Set the base image to Python 3.9
 FROM python:3.9-slim
 
