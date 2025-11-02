@@ -1,4 +1,4 @@
-# Step 1: Set the base image to Python 3.9
+# Step 1: Set the base image to Python 3.90
 FROM python:3.9-slim
 
 # Step 2: Set the working directory inside the container
